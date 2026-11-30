@@ -16,7 +16,7 @@ I'm currently looking for a DevOps, SysAdmin, or software engineering internship
 - Microsoft Certified: Azure Fundamentals (AZ-900)
 
 # 📂 Projects
-- TicTacToe game - Ruby
+- TicTacToe game(https://github.com/gwwwps/tictactoegame) - A TicTacToe game with PvP and PvC modes
 - Wordle - C++
 
 # 📫 Connect with me
